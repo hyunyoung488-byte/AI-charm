@@ -1,0 +1,17 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.env
+
+# Credentials and private keys
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
